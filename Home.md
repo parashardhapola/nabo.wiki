@@ -1,1 +1,1 @@
-Welcome to the nabo wiki!
+Please see [here](https://nabo.readthedocs.io/en/latest/) for the documentation of Nabo.
